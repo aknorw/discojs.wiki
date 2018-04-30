@@ -1,0 +1,7 @@
+* [Home](https://github.com/aknorw/discojs/wiki/Home)
+* [Static methods](https://github.com/aknorw/discojs/wiki/Static-methods)
+* [Database](https://github.com/aknorw/discojs/wiki/Database)
+  * [Releases](https://github.com/aknorw/discojs/wiki/Database#releases)
+  * [Masters](https://github.com/aknorw/discojs/wiki/Database#masters)
+  * [Artists](https://github.com/aknorw/discojs/wiki/Database#artists)
+  * [Labels](https://github.com/aknorw/discojs/wiki/Database#labels)
