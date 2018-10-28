@@ -171,6 +171,20 @@ param | required | type | -
 
 [See on Discogs API documentation](https://www.discogs.com/developers/#page:user-collection,header:user-collection-collection-post)
 
+### Get items in folder
+
+```js
+client.getItemsInFolderForUser(username, folderId, sort)
+```
+
+param | required | type | -
+--- | --- | --- | ---
+`username` | *true* | string |
+`folderId` | *true* | int |
+`sort` | *false* | object | See [sort](https://github.com/aknorw/discojs/wiki/Utils#sort) - by `label`, `artist`, `title`, `catno`, `format`, `rating`, `year` or `added`
+
+[See on Discogs API documentation](https://www.discogs.com/developers/#page:user-collection,header:user-collection-collection-items-by-folder)
+
 ## Custom fields
 
 ```js
