@@ -174,13 +174,14 @@ param | required | type | -
 ### Get items in folder
 
 ```js
-client.getItemsInFolderForUser(username, folderId, sort)
+client.getItemsInFolderForUser(username, folderId, pagination, sort)
 ```
 
 param | required | type | -
 --- | --- | --- | ---
 `username` | *true* | string |
 `folderId` | *true* | int |
+`pagination`| *false* | object | See [paginate](https://github.com/aknorw/discojs/wiki/Utils#paginate)
 `sort` | *false* | object | See [sort](https://github.com/aknorw/discojs/wiki/Utils#sort) - by `label`, `artist`, `title`, `catno`, `format`, `rating`, `year` or `added`
 
 [See on Discogs API documentation](https://www.discogs.com/developers/#page:user-collection,header:user-collection-collection-items-by-folder)
